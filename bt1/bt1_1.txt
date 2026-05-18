@@ -1,0 +1,22 @@
+1. Web Service là gì?
+    - Web Service là một cơ chế cho phép các ứng dụng khác nhau, dù được phát triển bằng ngôn ngữ hay nền tảng nào,
+    vẫn có thể "giao tiếp" và "trao đổi dữ liệu" với nhau qua mạng dùng các giao thức chuẩn.
+    Nó đóng vai trò như một "phiên dịch viên" và "người quản lý cửa" tập trung. Thay vì mỗi ứng dụng tự loay hoay với dữ liệu,
+    chúng sẽ gửi yêu cầu đến Web Service, và Web Service sẽ xử lý logic nghiệp vụ, truy cập dữ liệu và trả về kết quả theo một định dạng đã thống nhất.
+2.
+
+    Tiêu chí so sánh	SOAP (Simple Object Access Protocol)	REST (Representational State Transfer)
+    1. Bản chất	Là một giao thức (Protocol) với các quy tắc nghiêm ngặt.	Là một kiểu kiến trúc (Architectural Style) linh hoạt.
+    2. Định dạng dữ liệu	Chỉ hỗ trợ duy nhất XML.	Hỗ trợ nhiều định dạng: JSON (phổ biến nhất), XML, HTML, Plain Text...
+    3. Giao thức truyền tải	Hoạt động trên HTTP, SMTP, TCP, UDP...	Chủ yếu hoạt động trên giao thức HTTP.
+    4. Hiệu suất & Băng thông	Chậm hơn và tốn băng thông do cấu trúc XML phức tạp và có nhiều phần header.	Nhanh và nhẹ hơn, phù hợp cho thiết bị di động và ứng dụng web hiện đại.
+    5. Bảo mật	Có tính bảo mật cao nhờ chuẩn WS-Security tích hợp sẵn, phù hợp cho ngân hàng và tài chính.	Dựa trên bảo mật của giao thức truyền tải (HTTPS) và các token như OAuth2.
+    6. Khả năng Cache	Không thể lưu vào bộ nhớ đệm (Non-cacheable).	Có thể lưu vào bộ nhớ đệm (Cacheable), giúp tăng tốc độ truy cập.
+
+3.
+        1. Độ nhẹ và kích thước nhỏ hơn
+        Kích thước dữ liệu: JSON thường có kích thước nhỏ hơn XML do không cần các thẻ mở và đóng, giúp giảm băng thông khi truyền tải.
+        Tốc độ truyền tải: Vì kích thước nhỏ hơn, JSON có thể được truyền tải nhanh hơn qua mạng, cải thiện hiệu suất của ứng dụng.
+        2. Dễ đọc và dễ sử dụng
+        Cú pháp đơn giản: JSON có cú pháp dễ hiểu hơn, gần gũi với lập trình viên, đặc biệt là những người làm việc với JavaScript. Điều này giúp cho việc phát triển và bảo trì mã dễ dàng hơn.
+        Tính tương thích: JSON dễ dàng được chuyển đổi thành đối tượng trong nhiều ngôn ngữ lập trình, trong khi XML thường yêu cầu các thư viện phức tạp hơn để phân tích cú pháp.
